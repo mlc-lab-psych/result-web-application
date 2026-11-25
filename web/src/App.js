@@ -277,6 +277,12 @@ function App() {
                                 <img src={Arrow} alt={"Arrow Icon"} className={"arrow"}/>
                             </span>
                         </div>
+                        <div onClick={()=>navigate("/mlc-1054")} className={"experiment-blob"}>
+                            <span>
+                                MLC-1054
+                                <img src={Arrow} alt={"Arrow Icon"} className={"arrow"}/>
+                            </span>
+                        </div>
                   </div>
               </div>
               <div className={"experiments-section"}>
