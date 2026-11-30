@@ -23,7 +23,9 @@ export const routes = [
     {path: "/mlc-1049",                     cred_file: "mlc_1048",          url: "https://alive-5b7bc-default-rtdb.firebaseio.com/",            experimentName: "MLC 1049",                                       reference:"mlc1049/results"},
     {path: "/mlc-1051",                     cred_file: "mlc_1048",          url: "https://alive-5b7bc-default-rtdb.firebaseio.com/",            experimentName: "MLC 1051",                                       reference:"mlc1051/users/new"},
     {path: "/mlc-1052",                     cred_file: "mlc_1048",          url: "https://alive-5b7bc-default-rtdb.firebaseio.com/",            experimentName: "MLC 1052",                                       reference:"mlc1052/users/new"},
-    {path: "/mlc-1054",                     cred_file: "mlc_1048",          url: "https://alive-5b7bc-default-rtdb.firebaseio.com/",            experimentName: "MLC 1054",                                       reference:"mlc1054/users/new"}
+    {path: "/mlc-1054",                     cred_file: "mlc_1048",          url: "https://alive-5b7bc-default-rtdb.firebaseio.com/",            experimentName: "MLC 1054",                                       reference:"mlc1054/users/new"},
+    {path: "/mlc-1055",                     cred_file: "mlc_1048",          url: "https://alive-5b7bc-default-rtdb.firebaseio.com/",            experimentName: "MLC 1055",                                       reference:"mlc1055/users/new"},
+    {path: "/mlc-1056",                     cred_file: "mlc_1048",          url: "https://alive-5b7bc-default-rtdb.firebaseio.com/",            experimentName: "MLC 1056",                                       reference:"mlc1056/users/new"}
 ];
 
 //for vercel
